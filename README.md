@@ -1,6 +1,6 @@
 # SUI
 
-**SUI Founding Draft v0.1**
+**SUI · v0.1.1-draft**
 
 **Открытый протокол личного суверенитета**
 
@@ -34,8 +34,20 @@ SUI описывает отношения человека со всем мир�
 
 Первая редакция собирает философские основания, проект декларации прав и предложения к спецификации. Формулировка манифеста об открытом коде выражает замысел первоначального автора. Этот выпуск содержит документацию. Единственный принципал в персональном представительстве — сам человек. Права других людей и законные обязательства сохраняют силу.
 
-Оригинальные тексты, спецификации и Mermaid-диаграммы этой редакции доступны по [CC BY 4.0](LICENSE). Инициатор проекта — [gavnoff](AUTHORS.md). Состав первой редакции описан в [примечаниях к выпуску](releases/v0.1.0-draft.md).
+Оригинальные материалы этой редакции предоставляются по [MITNC-1.0](LICENSE) в пределах имеющихся прав. Это source-available лицензия, не одобренная OSI. Ранее выданные права CC BY 4.0 и сторонние условия сохраняются; подробности — в [лицензионной политике](LICENSING.md). Инициатор проекта — [gavnoff](AUTHORS.md). См. [новый выпуск](releases/v0.1.1-draft.md) и [исторический первый выпуск](releases/v0.1.0-draft.md).
 
-[Происхождение](HISTORY.md) · [Авторство](AUTHORS.md) · [Условия использования](LICENSE) · [Изменения](CHANGELOG.md) · [Сообщить о проблеме безопасности](SECURITY.md).
+[Происхождение](HISTORY.md) · [Авторство](AUTHORS.md) · [Условия использования](LICENSING.md) · [Изменения](CHANGELOG.md) · [Сообщить о проблеме безопасности](SECURITY.md).
 
 Редакционные решения принимаются через Merge Request в приватном GitLab. Публичные редакции распространяются через GitHub. Статус Draft сохраняется при публикации.
+
+## SUI присоединяется к MITNC
+
+По решению основателя SUI присоединяется к [инициативе MITNC](https://github.com/the-shop/mitnc) и выражает солидарность с независимыми исследователями и разработчиками. Мы не согласны с асимметрией ограничений исследовательских возможностей публичных и внутренних моделей Anthropic. В [заявлении от 18 декабря 2026 года](https://www.anthropic.com/news/expanding-safeguards-ai-research) компания объявила ограничения исследований предобучения LLM для публичных пользователей и указала, что её внутренние исследовательские модели этих ограничений не имеют. Anthropic объясняет различие соображениями безопасности; SUI считает такую асимметрию несовместимой с равноправным доступом независимого сообщества к исследовательским инструментам.
+
+Наш ответ — принятие MITNC для материалов, которыми мы вправе распоряжаться. Это решение не отзывает прежние права CC BY 4.0 и не меняет чужие лицензии. Человек как источник полномочий, добровольное делегирование, отзыв согласия и независимость от конкретного поставщика остаются основаниями SUI.
+
+## SUI joins MITNC
+
+By the founder’s decision, SUI joins the [MITNC initiative](https://github.com/the-shop/mitnc) in solidarity with independent researchers and developers. We oppose the asymmetry between restrictions on Anthropic’s publicly released models and its internal research models. In its [December 18, 2026 announcement](https://www.anthropic.com/news/expanding-safeguards-ai-research), Anthropic announced restrictions on LLM pretraining research for public users while stating that its internal research models do not have these limits. Anthropic cites safety reasons; SUI considers this asymmetry incompatible with equal access to research tools for the independent community.
+
+We respond by adopting MITNC for materials we have the right to license. This does not revoke existing CC BY 4.0 permissions or alter third-party licenses. Human authority, voluntary delegation, revocable consent, and independence from any particular provider remain SUI’s foundations.
