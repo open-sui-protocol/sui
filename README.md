@@ -1,6 +1,10 @@
 # SUI
 
-**SUI · v0.1.1-draft**
+[Русский](README.md) · [English](locales/en/README.md) · [简体中文](locales/zh-Hans/README.md)
+
+[О переводах](docs/localization.md) · [Словарь](docs/terminology.md)
+
+**SUI · v0.1.2-draft**
 
 **Открытый протокол личного суверенитета**
 

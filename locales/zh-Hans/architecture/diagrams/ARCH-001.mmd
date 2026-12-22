@@ -1,0 +1,14 @@
+flowchart TB
+    H["HUMAN / PRINCIPAL<br/>人是权限的来源"]
+    W["WILL / INTENT<br/>意愿与意图"]
+    P["AUTHORITY / POLICY<br/>权限与限制"]
+    R["REPRESENTATIVES<br/>代理和其他代表"]
+    A["ACTION<br/>在外部世界中获准的行动"]
+    E["RESULT / EVIDENCE<br/>结果及其证明"]
+    H --> W
+    W --> P
+    P --> R
+    R --> A
+    A --> E
+    E -.->|"检查与反馈"| H
+    H -.->|"修改规则与撤销授权"| P

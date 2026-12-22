@@ -1,0 +1,34 @@
+flowchart TB
+    H["PERSON<br/>Sole principal, owner and source of authority"]
+    I["SUI · Trusted interface<br/>Will · Interests · Consent · Delegation · Control"]
+    subgraph A["Autonomous representation infrastructure"]
+        direction LR
+        L["Legal agents<br/>Authority and rights"]
+        P["Protective agents<br/>Interests and risks"]
+        E["Executive agents<br/>Actions and result"]
+    end
+    C["Verifiable rules · Decision log · Execution oversight"]
+    B{{"Sovereignty boundary<br/>Verification of authority, requirements, proposals and admissibility of actions"}}
+    subgraph W["WORLD"]
+        direction LR
+        G["State"]
+        F["Finance"]
+        K["Corporations"]
+        N["People"]
+        S["Services"]
+        O["Communities"]
+    end
+    H <--> I
+    I <--> L
+    I <--> P
+    I <--> E
+    L --> C
+    P --> C
+    E --> C
+    C <--> B
+    B <--> G
+    B <--> F
+    B <--> K
+    B <--> N
+    B <--> S
+    B <--> O

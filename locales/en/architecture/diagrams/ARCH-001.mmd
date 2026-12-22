@@ -1,0 +1,14 @@
+flowchart TB
+    H["HUMAN / PRINCIPAL<br/>Person — source of authority"]
+    W["WILL / INTENT<br/>Will and intentions"]
+    P["AUTHORITY / POLICY<br/>Authority and restrictions"]
+    R["REPRESENTATIVES<br/>Agents and other representatives"]
+    A["ACTION<br/>Permitted actions in the external world"]
+    E["RESULT / EVIDENCE<br/>Result and its confirmation"]
+    H --> W
+    W --> P
+    P --> R
+    R --> A
+    A --> E
+    E -.->|"Verification and feedback"| H
+    H -.->|"Changing rules and revocation of authority"| P
