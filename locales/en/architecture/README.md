@@ -1,4 +1,4 @@
-[Русский](../../../architecture/README.md) · [English](README.md) · [简体中文](../../zh-Hans/architecture/README.md)
+[Русский](../../../architecture/README.md) · [English](README.md) · [简体中文](../../zh-Hans/architecture/README.md) · [العربية](../../ar/architecture/README.md) · [Español](../../es/architecture/README.md) · [Português](../../pt-BR/architecture/README.md) · [Français](../../fr/architecture/README.md)
 
 # Architecture of relationships and authority
 

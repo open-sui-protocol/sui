@@ -1,4 +1,4 @@
-[Русский](../../../../rfc/sources/SUI-RFC-0001.original.ru.md) · [English](../../../en/rfc/sources/SUI-RFC-0001.original.ru.md) · [简体中文](SUI-RFC-0001.original.ru.md)
+[Русский](../../../../rfc/sources/SUI-RFC-0001.original.ru.md) · [English](../../../en/rfc/sources/SUI-RFC-0001.original.ru.md) · [简体中文](SUI-RFC-0001.original.ru.md) · [العربية](../../../ar/rfc/sources/SUI-RFC-0001.original.ru.md) · [Español](../../../es/rfc/sources/SUI-RFC-0001.original.ru.md) · [Português](../../../pt-BR/rfc/sources/SUI-RFC-0001.original.ru.md) · [Français](../../../fr/rfc/sources/SUI-RFC-0001.original.ru.md)
 
 # SUI-RFC-0001
 ## 个人自主权开放协议的定义

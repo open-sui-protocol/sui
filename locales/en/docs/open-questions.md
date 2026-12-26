@@ -1,4 +1,4 @@
-[Русский](../../../docs/open-questions.md) · [English](open-questions.md) · [简体中文](../../zh-Hans/docs/open-questions.md)
+[Русский](../../../docs/open-questions.md) · [English](open-questions.md) · [简体中文](../../zh-Hans/docs/open-questions.md) · [العربية](../../ar/docs/open-questions.md) · [Español](../../es/docs/open-questions.md) · [Português](../../pt-BR/docs/open-questions.md) · [Français](../../fr/docs/open-questions.md)
 
 # Open Questions
 

@@ -1,4 +1,4 @@
-[Русский](../../LICENSING.md) · [English](LICENSING.md) · [简体中文](../zh-Hans/LICENSING.md)
+[Русский](../../LICENSING.md) · [English](LICENSING.md) · [简体中文](../zh-Hans/LICENSING.md) · [العربية](../ar/LICENSING.md) · [Español](../es/LICENSING.md) · [Português](../pt-BR/LICENSING.md) · [Français](../fr/LICENSING.md)
 
 # SUI licensing policy / Licensing policy
 

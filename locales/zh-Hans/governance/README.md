@@ -1,4 +1,4 @@
-[Русский](../../../governance/README.md) · [English](../../en/governance/README.md) · [简体中文](README.md)
+[Русский](../../../governance/README.md) · [English](../../en/governance/README.md) · [简体中文](README.md) · [العربية](../../ar/governance/README.md) · [Español](../../es/governance/README.md) · [Português](../../pt-BR/governance/README.md) · [Français](../../fr/governance/README.md)
 
 # 项目治理
 

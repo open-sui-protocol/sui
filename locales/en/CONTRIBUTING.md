@@ -1,4 +1,4 @@
-[Русский](../../CONTRIBUTING.md) · [English](CONTRIBUTING.md) · [简体中文](../zh-Hans/CONTRIBUTING.md)
+[Русский](../../CONTRIBUTING.md) · [English](CONTRIBUTING.md) · [简体中文](../zh-Hans/CONTRIBUTING.md) · [العربية](../ar/CONTRIBUTING.md) · [Español](../es/CONTRIBUTING.md) · [Português](../pt-BR/CONTRIBUTING.md) · [Français](../fr/CONTRIBUTING.md)
 
 # Participating in SUI
 

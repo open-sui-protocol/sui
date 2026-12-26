@@ -1,4 +1,4 @@
-[Русский](../../../philosophy/sovereignty.md) · [English](sovereignty.md) · [简体中文](../../zh-Hans/philosophy/sovereignty.md)
+[Русский](../../../philosophy/sovereignty.md) · [English](sovereignty.md) · [简体中文](../../zh-Hans/philosophy/sovereignty.md) · [العربية](../../ar/philosophy/sovereignty.md) · [Español](../../es/philosophy/sovereignty.md) · [Português](../../pt-BR/philosophy/sovereignty.md) · [Français](../../fr/philosophy/sovereignty.md)
 
 # The philosophy of personal sovereignty
 

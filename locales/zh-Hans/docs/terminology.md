@@ -1,4 +1,4 @@
-[Русский](../../../docs/terminology.md) · [English](../../en/docs/terminology.md) · [简体中文](terminology.md)
+[Русский](../../../docs/terminology.md) · [English](../../en/docs/terminology.md) · [简体中文](terminology.md) · [العربية](../../ar/docs/terminology.md) · [Español](../../es/docs/terminology.md) · [Português](../../pt-BR/docs/terminology.md) · [Français](../../fr/docs/terminology.md)
 
 # SUI 术语表 · 1.0.0
 

@@ -1,4 +1,4 @@
-[Русский](../../../architecture/principles.md) · [English](principles.md) · [简体中文](../../zh-Hans/architecture/principles.md)
+[Русский](../../../architecture/principles.md) · [English](principles.md) · [简体中文](../../zh-Hans/architecture/principles.md) · [العربية](../../ar/architecture/principles.md) · [Español](../../es/architecture/principles.md) · [Português](../../pt-BR/architecture/principles.md) · [Français](../../fr/architecture/principles.md)
 
 # Principles of conceptual architecture
 

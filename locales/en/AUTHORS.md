@@ -1,4 +1,4 @@
-[Русский](../../AUTHORS.md) · [English](AUTHORS.md) · [简体中文](../zh-Hans/AUTHORS.md)
+[Русский](../../AUTHORS.md) · [English](AUTHORS.md) · [简体中文](../zh-Hans/AUTHORS.md) · [العربية](../ar/AUTHORS.md) · [Español](../es/AUTHORS.md) · [Português](../pt-BR/AUTHORS.md) · [Français](../fr/AUTHORS.md)
 
 # SUI authorship
 

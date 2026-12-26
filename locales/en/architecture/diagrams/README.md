@@ -1,4 +1,4 @@
-[Русский](../../../../architecture/diagrams/README.md) · [English](README.md) · [简体中文](../../../zh-Hans/architecture/diagrams/README.md)
+[Русский](../../../../architecture/diagrams/README.md) · [English](README.md) · [简体中文](../../../zh-Hans/architecture/diagrams/README.md) · [العربية](../../../ar/architecture/diagrams/README.md) · [Español](../../../es/architecture/diagrams/README.md) · [Português](../../../pt-BR/architecture/diagrams/README.md) · [Français](../../../fr/architecture/diagrams/README.md)
 
 # ARCH-001 · Formal model of authority
 

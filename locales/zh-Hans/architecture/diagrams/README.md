@@ -1,4 +1,4 @@
-[Русский](../../../../architecture/diagrams/README.md) · [English](../../../en/architecture/diagrams/README.md) · [简体中文](README.md)
+[Русский](../../../../architecture/diagrams/README.md) · [English](../../../en/architecture/diagrams/README.md) · [简体中文](README.md) · [العربية](../../../ar/architecture/diagrams/README.md) · [Español](../../../es/architecture/diagrams/README.md) · [Português](../../../pt-BR/architecture/diagrams/README.md) · [Français](../../../fr/architecture/diagrams/README.md)
 
 # ARCH-001 · 权限的形式化模型
 

@@ -1,4 +1,4 @@
-[Русский](../../../docs/documentation-rules.md) · [English](../../en/docs/documentation-rules.md) · [简体中文](documentation-rules.md)
+[Русский](../../../docs/documentation-rules.md) · [English](../../en/docs/documentation-rules.md) · [简体中文](documentation-rules.md) · [العربية](../../ar/docs/documentation-rules.md) · [Español](../../es/docs/documentation-rules.md) · [Português](../../pt-BR/docs/documentation-rules.md) · [Français](../../fr/docs/documentation-rules.md)
 
 # 文档维护规则
 

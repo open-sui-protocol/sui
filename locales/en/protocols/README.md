@@ -1,4 +1,4 @@
-[Русский](../../../protocols/README.md) · [English](README.md) · [简体中文](../../zh-Hans/protocols/README.md)
+[Русский](../../../protocols/README.md) · [English](README.md) · [简体中文](../../zh-Hans/protocols/README.md) · [العربية](../../ar/protocols/README.md) · [Español](../../es/protocols/README.md) · [Português](../../pt-BR/protocols/README.md) · [Français](../../fr/protocols/README.md)
 
 # Open protocol of personal sovereignty
 

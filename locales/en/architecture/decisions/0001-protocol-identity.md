@@ -1,4 +1,4 @@
-[Русский](../../../../architecture/decisions/0001-protocol-identity.md) · [English](0001-protocol-identity.md) · [简体中文](../../../zh-Hans/architecture/decisions/0001-protocol-identity.md)
+[Русский](../../../../architecture/decisions/0001-protocol-identity.md) · [English](0001-protocol-identity.md) · [简体中文](../../../zh-Hans/architecture/decisions/0001-protocol-identity.md) · [العربية](../../../ar/architecture/decisions/0001-protocol-identity.md) · [Español](../../../es/architecture/decisions/0001-protocol-identity.md) · [Português](../../../pt-BR/architecture/decisions/0001-protocol-identity.md) · [Français](../../../fr/architecture/decisions/0001-protocol-identity.md)
 
 # ADR-0001: SUI as an open protocol for personal sovereignty
 

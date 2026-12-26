@@ -1,6 +1,10 @@
-[Русский](../../CHANGELOG.md) · [English](../en/CHANGELOG.md) · [简体中文](CHANGELOG.md)
+[Русский](../../CHANGELOG.md) · [English](../en/CHANGELOG.md) · [简体中文](CHANGELOG.md) · [العربية](../ar/CHANGELOG.md) · [Español](../es/CHANGELOG.md) · [Português](../pt-BR/CHANGELOG.md) · [Français](../fr/CHANGELOG.md)
 
 # 公开版本历史
+
+## SUI · v0.1.3-draft
+
+新增了完整的阿拉伯语、西班牙语、巴西葡萄牙语和法语本地化版本。所有公开的实质性文档现均提供七种语言版本，并使用共用词汇表和导航；俄语仍为规范语言。参见[说明](releases/v0.1.3-draft.md)。
 
 ## SUI · v0.1.2-draft
 

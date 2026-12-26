@@ -1,4 +1,4 @@
-[Русский](../../../philosophy/human.md) · [English](../../en/philosophy/human.md) · [简体中文](human.md)
+[Русский](../../../philosophy/human.md) · [English](../../en/philosophy/human.md) · [简体中文](human.md) · [العربية](../../ar/philosophy/human.md) · [Español](../../es/philosophy/human.md) · [Português](../../pt-BR/philosophy/human.md) · [Français](../../fr/philosophy/human.md)
 
 # 人作为目的
 

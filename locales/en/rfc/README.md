@@ -1,4 +1,4 @@
-[Русский](../../../rfc/README.md) · [English](README.md) · [简体中文](../../zh-Hans/rfc/README.md)
+[Русский](../../../rfc/README.md) · [English](README.md) · [简体中文](../../zh-Hans/rfc/README.md) · [العربية](../../ar/rfc/README.md) · [Español](../../es/rfc/README.md) · [Português](../../pt-BR/rfc/README.md) · [Français](../../fr/rfc/README.md)
 
 # SUI RFCs
 

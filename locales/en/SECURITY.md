@@ -1,4 +1,4 @@
-[Русский](../../SECURITY.md) · [English](SECURITY.md) · [简体中文](../zh-Hans/SECURITY.md)
+[Русский](../../SECURITY.md) · [English](SECURITY.md) · [简体中文](../zh-Hans/SECURITY.md) · [العربية](../ar/SECURITY.md) · [Español](../es/SECURITY.md) · [Português](../pt-BR/SECURITY.md) · [Français](../fr/SECURITY.md)
 
 # Report a vulnerability or data leak
 

@@ -1,0 +1,11 @@
+[Русский](../../../docs/localization.md) · [English](../../en/docs/localization.md) · [简体中文](../../zh-Hans/docs/localization.md) · [العربية](../../ar/docs/localization.md) · [Español](localization.md) · [Português](../../pt-BR/docs/localization.md) · [Français](../../fr/docs/localization.md)
+
+# Idiomas y traducciones de SUI
+
+El ruso es el idioma canónico del proyecto y la fuente de sentido. En esta edición hay traducciones disponibles directamente de los documentos en ruso al inglés, chino simplificado, árabe, español, portugués brasileño y francés. Si las traducciones difieren del original ruso, el sentido lo determina el original; las ambigüedades deben comunicarse a los editores, en lugar de resolverse mediante cambios en las disposiciones filosóficas o normativas.
+
+Las traducciones conservan los estados Draft, los identificadores de RFC, ADR y entidades, y las palabras normativas MUST, MUST NOT, SHOULD, SHOULD NOT, MAY. Se utiliza un [glosario en siete idiomas](terminology.md) común. La revisión semántica automática y la traducción inversa ayudan a la edición, pero no constituyen una certificación de la traducción por una persona ni un dictamen jurídico. Los hablantes nativos pueden proponer correcciones conforme a las [reglas de participación](../CONTRIBUTING.md).
+
+Los originales permanecen en los mismos directorios; los materiales localizados se encuentran en locales con la misma estructura lógica. La navegación conduce al idioma seleccionado, y el enlace «Ruso» conduce al documento canónico. La tabla de términos en siete idiomas se conserva idéntica en todas las localizaciones; el documento jurídico LICENSE no se duplica. La traducción del aviso histórico de licencia tiene únicamente fines informativos y no sustituye al original. Se aplican la [política de licencias](../LICENSING.md) y el documento jurídico [LICENSE](../../../LICENSE).
+
+Un cambio en el documento ruso deja desactualizada su traducción hasta que se revise la nueva edición. La automatización prepara una propuesta de cambios separada; no modifica el sentido canónico, no aprueba el árbol público ni publica materiales por sí sola. La publicación pasa por la revisión habitual de su contenido y una aprobación separada por parte del propietario.

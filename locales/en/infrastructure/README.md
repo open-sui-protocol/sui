@@ -1,4 +1,4 @@
-[Русский](../../../infrastructure/README.md) · [English](README.md) · [简体中文](../../zh-Hans/infrastructure/README.md)
+[Русский](../../../infrastructure/README.md) · [English](README.md) · [简体中文](../../zh-Hans/infrastructure/README.md) · [العربية](../../ar/infrastructure/README.md) · [Español](../../es/infrastructure/README.md) · [Português](../../pt-BR/infrastructure/README.md) · [Français](../../fr/infrastructure/README.md)
 
 # Implementation infrastructure
 

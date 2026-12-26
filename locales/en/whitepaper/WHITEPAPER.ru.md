@@ -1,4 +1,4 @@
-[Русский](../../../whitepaper/WHITEPAPER.ru.md) · [English](WHITEPAPER.ru.md) · [简体中文](../../zh-Hans/whitepaper/WHITEPAPER.ru.md)
+[Русский](../../../whitepaper/WHITEPAPER.ru.md) · [English](WHITEPAPER.ru.md) · [简体中文](../../zh-Hans/whitepaper/WHITEPAPER.ru.md) · [العربية](../../ar/whitepaper/WHITEPAPER.ru.md) · [Español](../../es/whitepaper/WHITEPAPER.ru.md) · [Português](../../pt-BR/whitepaper/WHITEPAPER.ru.md) · [Français](../../fr/whitepaper/WHITEPAPER.ru.md)
 
 # SUI: An Open Protocol for Personal Sovereignty
 

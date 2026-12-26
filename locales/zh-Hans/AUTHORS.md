@@ -1,4 +1,4 @@
-[Русский](../../AUTHORS.md) · [English](../en/AUTHORS.md) · [简体中文](AUTHORS.md)
+[Русский](../../AUTHORS.md) · [English](../en/AUTHORS.md) · [简体中文](AUTHORS.md) · [العربية](../ar/AUTHORS.md) · [Español](../es/AUTHORS.md) · [Português](../pt-BR/AUTHORS.md) · [Français](../fr/AUTHORS.md)
 
 # SUI 的作者信息
 

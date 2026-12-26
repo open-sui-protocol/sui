@@ -1,4 +1,4 @@
-[Русский](../../../community/README.md) · [English](README.md) · [简体中文](../../zh-Hans/community/README.md)
+[Русский](../../../community/README.md) · [English](README.md) · [简体中文](../../zh-Hans/community/README.md) · [العربية](../../ar/community/README.md) · [Español](../../es/community/README.md) · [Português](../../pt-BR/community/README.md) · [Français](../../fr/community/README.md)
 
 # Community
 

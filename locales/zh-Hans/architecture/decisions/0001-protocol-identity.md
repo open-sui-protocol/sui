@@ -1,4 +1,4 @@
-[Русский](../../../../architecture/decisions/0001-protocol-identity.md) · [English](../../../en/architecture/decisions/0001-protocol-identity.md) · [简体中文](0001-protocol-identity.md)
+[Русский](../../../../architecture/decisions/0001-protocol-identity.md) · [English](../../../en/architecture/decisions/0001-protocol-identity.md) · [简体中文](0001-protocol-identity.md) · [العربية](../../../ar/architecture/decisions/0001-protocol-identity.md) · [Español](../../../es/architecture/decisions/0001-protocol-identity.md) · [Português](../../../pt-BR/architecture/decisions/0001-protocol-identity.md) · [Français](../../../fr/architecture/decisions/0001-protocol-identity.md)
 
 # ADR-0001: SUI 作为开放的个人自主权协议
 

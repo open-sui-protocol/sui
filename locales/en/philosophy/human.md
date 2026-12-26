@@ -1,4 +1,4 @@
-[Русский](../../../philosophy/human.md) · [English](human.md) · [简体中文](../../zh-Hans/philosophy/human.md)
+[Русский](../../../philosophy/human.md) · [English](human.md) · [简体中文](../../zh-Hans/philosophy/human.md) · [العربية](../../ar/philosophy/human.md) · [Español](../../es/philosophy/human.md) · [Português](../../pt-BR/philosophy/human.md) · [Français](../../fr/philosophy/human.md)
 
 # The person as the end
 

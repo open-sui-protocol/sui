@@ -1,4 +1,4 @@
-[Русский](../../../architecture/README.md) · [English](../../en/architecture/README.md) · [简体中文](README.md)
+[Русский](../../../architecture/README.md) · [English](../../en/architecture/README.md) · [简体中文](README.md) · [العربية](../../ar/architecture/README.md) · [Español](../../es/architecture/README.md) · [Português](../../pt-BR/architecture/README.md) · [Français](../../fr/architecture/README.md)
 
 # 关系与权限架构
 

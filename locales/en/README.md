@@ -1,10 +1,10 @@
-[Русский](../../README.md) · [English](README.md) · [简体中文](../zh-Hans/README.md)
+[Русский](../../README.md) · [English](README.md) · [简体中文](../zh-Hans/README.md) · [العربية](../ar/README.md) · [Español](../es/README.md) · [Português](../pt-BR/README.md) · [Français](../fr/README.md)
 
 # SUI
 
 [About translations](docs/localization.md) · [Glossary](docs/terminology.md)
 
-**SUI · v0.1.2-draft**
+**SUI · v0.1.3-draft**
 
 **Open Personal Sovereignty Protocol**
 
@@ -14,9 +14,9 @@
 
 **A person is not obliged to serve the world.**
 
-SUI describes a person's relationships with the whole world: the source of authority, the expression of will, delegation, confirmation of consent, verification of performance, and revocation. It is an open protocol that allows multiple independent implementations.
+SUI describes a person's relations with the whole world: the source of authority, expression of will, delegation, confirmation of consent, verification of performance and revocation. It is an open protocol that permits multiple independent implementations.
 
-A personal AI, an agent infrastructure, a collective system of representation, a commercial service, and an autonomous local installation can implement SUI. Artificial intelligence is not required. Neither Paperclip, nor any particular LLM, nor the project's future infrastructure defines what SUI is. Human, software, organizational, and hybrid representatives are described in the RFC.
+A personal AI, agent infrastructure, a collective system of representation, a commercial service and an autonomous local installation can implement SUI. Artificial intelligence is not required. Neither Paperclip, nor any particular LLM, nor the project's future infrastructure defines what SUI is. Human, software, organizational and hybrid representatives are described in the RFCs.
 
 Any person or community should be able to create a compatible implementation without permission from the original authors. Detailed compatibility criteria are still being developed; no official certification has been established.
 

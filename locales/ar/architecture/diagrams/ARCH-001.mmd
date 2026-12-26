@@ -1,0 +1,14 @@
+flowchart TB
+    H["HUMAN / PRINCIPAL<br/>الإنسان مصدر الصلاحيات"]
+    W["WILL / INTENT<br/>الإرادة والنوايا"]
+    P["AUTHORITY / POLICY<br/>الصلاحيات والقيود"]
+    R["REPRESENTATIVES<br/>الوكلاء والممثلون الآخرون"]
+    A["ACTION<br/>الأفعال المسموح بها في العالم الخارجي"]
+    E["RESULT / EVIDENCE<br/>النتيجة وإثباتها"]
+    H --> W
+    W --> P
+    P --> R
+    R --> A
+    A --> E
+    E -.->|"التحقق والتغذية الراجعة"| H
+    H -.->|"تغيير القواعد وسحب الصلاحيات"| P

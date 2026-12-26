@@ -1,4 +1,4 @@
-[Русский](../../../licenses/CC-BY-4.0-v0.1.0.md) · [English](../../en/licenses/CC-BY-4.0-v0.1.0.md) · [简体中文](CC-BY-4.0-v0.1.0.md)
+[Русский](../../../licenses/CC-BY-4.0-v0.1.0.md) · [English](../../en/licenses/CC-BY-4.0-v0.1.0.md) · [简体中文](CC-BY-4.0-v0.1.0.md) · [العربية](../../ar/licenses/CC-BY-4.0-v0.1.0.md) · [Español](../../es/licenses/CC-BY-4.0-v0.1.0.md) · [Português](../../pt-BR/licenses/CC-BY-4.0-v0.1.0.md) · [Français](../../fr/licenses/CC-BY-4.0-v0.1.0.md)
 
 **仅供参考的译文；以原始声明为准。** [原文](../../../licenses/CC-BY-4.0-v0.1.0.md)
 

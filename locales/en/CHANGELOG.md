@@ -1,6 +1,10 @@
-[Русский](../../CHANGELOG.md) · [English](CHANGELOG.md) · [简体中文](../zh-Hans/CHANGELOG.md)
+[Русский](../../CHANGELOG.md) · [English](CHANGELOG.md) · [简体中文](../zh-Hans/CHANGELOG.md) · [العربية](../ar/CHANGELOG.md) · [Español](../es/CHANGELOG.md) · [Português](../pt-BR/CHANGELOG.md) · [Français](../fr/CHANGELOG.md)
 
 # History of public editions
+
+## SUI · v0.1.3-draft
+
+Complete Arabic, Spanish, Brazilian Portuguese and French localizations have been added. All substantive public documents are available in seven languages with a shared glossary and navigation; Russian remains canonical. See the [notes](releases/v0.1.3-draft.md).
 
 ## SUI · v0.1.2-draft
 

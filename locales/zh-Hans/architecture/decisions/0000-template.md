@@ -1,4 +1,4 @@
-[Русский](../../../../architecture/decisions/0000-template.md) · [English](../../../en/architecture/decisions/0000-template.md) · [简体中文](0000-template.md)
+[Русский](../../../../architecture/decisions/0000-template.md) · [English](../../../en/architecture/decisions/0000-template.md) · [简体中文](0000-template.md) · [العربية](../../../ar/architecture/decisions/0000-template.md) · [Español](../../../es/architecture/decisions/0000-template.md) · [Português](../../../pt-BR/architecture/decisions/0000-template.md) · [Français](../../../fr/architecture/decisions/0000-template.md)
 
 # ADR-0000: 简短标题
 

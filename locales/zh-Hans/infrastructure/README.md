@@ -1,4 +1,4 @@
-[Русский](../../../infrastructure/README.md) · [English](../../en/infrastructure/README.md) · [简体中文](README.md)
+[Русский](../../../infrastructure/README.md) · [English](../../en/infrastructure/README.md) · [简体中文](README.md) · [العربية](../../ar/infrastructure/README.md) · [Español](../../es/infrastructure/README.md) · [Português](../../pt-BR/infrastructure/README.md) · [Français](../../fr/infrastructure/README.md)
 
 # 实现的基础设施
 

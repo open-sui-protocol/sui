@@ -1,4 +1,4 @@
-[Русский](../../../manifesto/MANIFESTO.ru.md) · [English](MANIFESTO.ru.md) · [简体中文](../../zh-Hans/manifesto/MANIFESTO.ru.md)
+[Русский](../../../manifesto/MANIFESTO.ru.md) · [English](MANIFESTO.ru.md) · [简体中文](../../zh-Hans/manifesto/MANIFESTO.ru.md) · [العربية](../../ar/manifesto/MANIFESTO.ru.md) · [Español](../../es/manifesto/MANIFESTO.ru.md) · [Português](../../pt-BR/manifesto/MANIFESTO.ru.md) · [Français](../../fr/manifesto/MANIFESTO.ru.md)
 
 # SUI
 ## A manifesto of personal sovereignty

@@ -1,4 +1,4 @@
-[Русский](../../../protocols/README.md) · [English](../../en/protocols/README.md) · [简体中文](README.md)
+[Русский](../../../protocols/README.md) · [English](../../en/protocols/README.md) · [简体中文](README.md) · [العربية](../../ar/protocols/README.md) · [Español](../../es/protocols/README.md) · [Português](../../pt-BR/protocols/README.md) · [Français](../../fr/protocols/README.md)
 
 # 个人自主权开放协议
 

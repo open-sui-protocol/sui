@@ -1,4 +1,4 @@
-[Русский](../../../../rfc/sources/SUI-RFC-0001.original.ru.md) · [English](SUI-RFC-0001.original.ru.md) · [简体中文](../../../zh-Hans/rfc/sources/SUI-RFC-0001.original.ru.md)
+[Русский](../../../../rfc/sources/SUI-RFC-0001.original.ru.md) · [English](SUI-RFC-0001.original.ru.md) · [简体中文](../../../zh-Hans/rfc/sources/SUI-RFC-0001.original.ru.md) · [العربية](../../../ar/rfc/sources/SUI-RFC-0001.original.ru.md) · [Español](../../../es/rfc/sources/SUI-RFC-0001.original.ru.md) · [Português](../../../pt-BR/rfc/sources/SUI-RFC-0001.original.ru.md) · [Français](../../../fr/rfc/sources/SUI-RFC-0001.original.ru.md)
 
 # SUI-RFC-0001
 ## Definition of the open protocol of personal sovereignty

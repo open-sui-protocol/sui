@@ -1,4 +1,4 @@
-[Русский](../../SECURITY.md) · [English](../en/SECURITY.md) · [简体中文](SECURITY.md)
+[Русский](../../SECURITY.md) · [English](../en/SECURITY.md) · [简体中文](SECURITY.md) · [العربية](../ar/SECURITY.md) · [Español](../es/SECURITY.md) · [Português](../pt-BR/SECURITY.md) · [Français](../fr/SECURITY.md)
 
 # 报告漏洞或泄露
 

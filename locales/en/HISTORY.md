@@ -1,4 +1,4 @@
-[Русский](../../HISTORY.md) · [English](HISTORY.md) · [简体中文](../zh-Hans/HISTORY.md)
+[Русский](../../HISTORY.md) · [English](HISTORY.md) · [简体中文](../zh-Hans/HISTORY.md) · [العربية](../ar/HISTORY.md) · [Español](../es/HISTORY.md) · [Português](../pt-BR/HISTORY.md) · [Français](../fr/HISTORY.md)
 
 # Origins of SUI
 

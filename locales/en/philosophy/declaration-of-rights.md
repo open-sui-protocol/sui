@@ -1,4 +1,4 @@
-[Русский](../../../philosophy/declaration-of-rights.md) · [English](declaration-of-rights.md) · [简体中文](../../zh-Hans/philosophy/declaration-of-rights.md)
+[Русский](../../../philosophy/declaration-of-rights.md) · [English](declaration-of-rights.md) · [简体中文](../../zh-Hans/philosophy/declaration-of-rights.md) · [العربية](../../ar/philosophy/declaration-of-rights.md) · [Español](../../es/philosophy/declaration-of-rights.md) · [Português](../../pt-BR/philosophy/declaration-of-rights.md) · [Français](../../fr/philosophy/declaration-of-rights.md)
 
 # Declaration of Human Rights in the Context of SUI
 

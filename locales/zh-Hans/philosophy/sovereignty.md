@@ -1,4 +1,4 @@
-[Русский](../../../philosophy/sovereignty.md) · [English](../../en/philosophy/sovereignty.md) · [简体中文](sovereignty.md)
+[Русский](../../../philosophy/sovereignty.md) · [English](../../en/philosophy/sovereignty.md) · [简体中文](sovereignty.md) · [العربية](../../ar/philosophy/sovereignty.md) · [Español](../../es/philosophy/sovereignty.md) · [Português](../../pt-BR/philosophy/sovereignty.md) · [Français](../../fr/philosophy/sovereignty.md)
 
 # 个人自主权的哲学
 

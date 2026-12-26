@@ -1,4 +1,4 @@
-[Русский](../../../architecture/principles.md) · [English](../../en/architecture/principles.md) · [简体中文](principles.md)
+[Русский](../../../architecture/principles.md) · [English](../../en/architecture/principles.md) · [简体中文](principles.md) · [العربية](../../ar/architecture/principles.md) · [Español](../../es/architecture/principles.md) · [Português](../../pt-BR/architecture/principles.md) · [Français](../../fr/architecture/principles.md)
 
 # 概念架构原则
 

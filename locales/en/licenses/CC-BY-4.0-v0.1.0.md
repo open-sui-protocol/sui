@@ -1,4 +1,4 @@
-[Русский](../../../licenses/CC-BY-4.0-v0.1.0.md) · [English](CC-BY-4.0-v0.1.0.md) · [简体中文](../../zh-Hans/licenses/CC-BY-4.0-v0.1.0.md)
+[Русский](../../../licenses/CC-BY-4.0-v0.1.0.md) · [English](CC-BY-4.0-v0.1.0.md) · [简体中文](../../zh-Hans/licenses/CC-BY-4.0-v0.1.0.md) · [العربية](../../ar/licenses/CC-BY-4.0-v0.1.0.md) · [Español](../../es/licenses/CC-BY-4.0-v0.1.0.md) · [Português](../../pt-BR/licenses/CC-BY-4.0-v0.1.0.md) · [Français](../../fr/licenses/CC-BY-4.0-v0.1.0.md)
 
 **Informational translation only; the original notice governs.** [Original](../../../licenses/CC-BY-4.0-v0.1.0.md)
 

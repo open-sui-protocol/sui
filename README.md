@@ -1,10 +1,10 @@
 # SUI
 
-[Русский](README.md) · [English](locales/en/README.md) · [简体中文](locales/zh-Hans/README.md)
+[Русский](README.md) · [English](locales/en/README.md) · [简体中文](locales/zh-Hans/README.md) · [العربية](locales/ar/README.md) · [Español](locales/es/README.md) · [Português](locales/pt-BR/README.md) · [Français](locales/fr/README.md)
 
 [О переводах](docs/localization.md) · [Словарь](docs/terminology.md)
 
-**SUI · v0.1.2-draft**
+**SUI · v0.1.3-draft**
 
 **Открытый протокол личного суверенитета**
 
